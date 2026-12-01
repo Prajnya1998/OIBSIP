@@ -1,0 +1,6 @@
+RFM_Segment,Customer_Count,Avg_Recency,Avg_Frequency,Avg_Monetary,Customer_Percentage
+At Risk Customers,994,171.06,1.2,312.32,22.91
+Best Customers,1260,19.9,9.95,5412.17,29.05
+Lost / Low Value,300,267.83,1.0,161.19,6.92
+Loyal Customers,844,52.35,3.25,1249.79,19.46
+Potential Customers,940,87.01,1.87,696.0,21.67

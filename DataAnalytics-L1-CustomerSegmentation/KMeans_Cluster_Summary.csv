@@ -1,0 +1,5 @@
+KMeans_Segment,Customer_Count,Avg_Recency,Avg_Frequency,Avg_Monetary,Customer_Percentage
+Champions / High-Value Customers,713,12.17,13.75,8088.02,16.44
+Inactive / At-Risk Customers,1622,181.51,1.32,341.0,37.39
+Loyal / Regular Customers,1166,71.64,4.08,1801.78,26.88
+"Recent, Low-Frequency Customers",837,17.7,2.19,557.32,19.29
