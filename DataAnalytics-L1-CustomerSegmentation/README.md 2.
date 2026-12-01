@@ -1,1 +1,128 @@
+# Customer Segmentation Analysis Using RFM and K-Means Clustering
 
+## Project Overview
+This project focuses on analysing customer purchasing behaviour and identifying meaningful customer segments using RFM (Recency, Frequency, Monetary) analysis and K-Means clustering.
+
+The objective is to help businesses understand their customers, identify high-value customers, improve customer retention and develop targeted marketing strategies.
+
+## Project Objectives
+- Perform data cleaning and preprocessing.
+- Analyse customer purchasing patterns.
+- Calculate Recency, Frequency and Monetary values.
+- Create customer segments using RFM scoring.
+- Apply K-Means clustering to group customers.
+- Visualise and interpret customer segments.
+- Provide actionable business recommendations.
+
+## Dataset Information
+**Dataset:** Online Retail
+
+**Source:** UCI Machine Learning Repository  
+https://archive.ics.uci.edu/dataset/352/online+retail
+
+The dataset contains transactions from a UK-based online retail business between December 2010 and December 2011.
+
+- Original records: 541,909
+- Original columns: 8
+- Cleaned transaction records: 392,692
+- Unique customers analysed: 4,338
+
+## Tools and Technologies
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+## Data Cleaning and Preprocessing
+The following operations were performed:
+- Checked missing values and duplicate records.
+- Removed records without Customer IDs.
+- Removed duplicate transactions.
+- Excluded cancelled invoices.
+- Removed transactions with non-positive quantities and unit prices.
+- Created a TotalPrice column.
+
+## RFM Analysis
+RFM analysis was performed using:
+
+- **Recency:** Days since the customer's last purchase.
+- **Frequency:** Number of unique invoices per customer.
+- **Monetary:** Total historical spending by each customer.
+
+Customers were classified into five RFM segments:
+1. Best Customers
+2. Loyal Customers
+3. Potential Customers
+4. At Risk Customers
+5. Lost / Low Value Customers
+
+## K-Means Clustering
+K-Means clustering was applied using Recency, Frequency and Monetary features.
+
+The process included:
+- Log transformation.
+- Feature scaling using StandardScaler.
+- Elbow Method.
+- Silhouette Score evaluation.
+- K-Means clustering with four clusters.
+
+K=2 achieved the highest silhouette score, while K=4 was selected to provide more detailed and actionable business segments.
+
+## Customer Segmentation Results
+
+| Customer Segment | Customers | Percentage |
+|---|---:|---:|
+| Champions / High-Value | 713 | 16.44% |
+| Inactive / At-Risk | 1,622 | 37.39% |
+| Recent, Low-Frequency | 837 | 19.29% |
+| Loyal / Regular | 1,166 | 26.88% |
+
+## Visualisations
+The project includes six visualisations:
+1. K-Means Cluster Distribution
+2. Recency vs Monetary Cluster Plot
+3. Frequency vs Monetary Cluster Plot
+4. Average RFM Cluster Profiles
+5. Elbow Method
+6. Silhouette Scores
+
+## Business Recommendations
+
+**Champions / High-Value Customers**
+- Offer exclusive rewards and loyalty benefits.
+- Encourage referrals and repeat purchases.
+
+**Inactive / At-Risk Customers**
+- Run targeted win-back campaigns.
+- Offer personalised discounts.
+
+**Recent, Low-Frequency Customers**
+- Encourage second and third purchases.
+- Recommend complementary products.
+
+**Loyal / Regular Customers**
+- Provide personalised recommendations.
+- Introduce loyalty points and product bundles.
+
+## Project Files
+- `Customer_Segmentation_Analysis.ipynb` – Complete Python analysis.
+- `Online_Retail.xlsx` – Original dataset.
+- `Customer_RFM_and_Clusters.csv` – Customer-level RFM and clustering results.
+- `KMeans_Cluster_Summary.csv` – K-Means cluster summary.
+- `RFM_Segment_Summary.csv` – RFM segment summary.
+- Six PNG files containing project visualisations.
+
+## Conclusion
+This project demonstrates how RFM analysis and K-Means clustering can identify valuable customer groups and purchasing behaviour patterns.
+
+The findings can help businesses improve customer retention, create targeted marketing campaigns and develop better customer relationship strategies.
+
+## Author
+**Name:** Prajnya Paramita Bhol  
+**Track:** Data Analytics  
+**Internship:** Oasis Infobyte – OIB-SIP
+
+**Dataset Attribution:** Online Retail Dataset, UCI Machine Learning Repository (CC BY 4.0).
