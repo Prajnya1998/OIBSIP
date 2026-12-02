@@ -1,0 +1,9 @@
+Column,Missing_Count,Missing_Percentage,Data_Type,Unique_Values
+CustomerID,0,0.0,string,142
+Name,0,0.0,string,129
+Email,13,9.15,string,124
+Phone,3,2.11,string,134
+Country,0,0.0,str,6
+SignupDate,0,0.0,datetime64[us],130
+Category,0,0.0,str,6
+OrderAmount,30,21.13,Float64,107
